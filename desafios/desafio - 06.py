@@ -30,7 +30,7 @@ class Caneta:
         print("\n" * quantidade)
 
 
-# Criando as canetas
+# Criando as canetas 
 c1 = Caneta("blue")
 c2 = Caneta("dark_orange")
 c3 = Caneta("green")
