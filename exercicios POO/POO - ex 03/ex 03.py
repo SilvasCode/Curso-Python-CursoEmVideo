@@ -5,7 +5,7 @@ Cria uma conta bancária e permite fazer saques e depósitos
     def __init__(self, id, nome, saldo = 0): # met construtor
         self.id = id
         self.titular = nome
-        self.saldo = saldo
+        self.saldo = saldo 
         print(f"[Conta: {self.id} criada com sucesso. Saldo atual de R${self.saldo:,.2f}]")
 
     def __str__(self):
