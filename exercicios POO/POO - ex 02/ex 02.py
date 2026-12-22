@@ -1,4 +1,4 @@
-# Declaração de classe
+# Declaração de classe 
 class Gafanhoto:
     """
 Essa classe cria um Gafanhoto, que é uma pessoa que tem nome e idade.
