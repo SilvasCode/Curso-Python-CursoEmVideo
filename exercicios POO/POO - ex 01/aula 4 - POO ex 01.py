@@ -5,7 +5,7 @@ class Gafanhoto:
         self.nome = " "
         self.idade = 0
 
-    # Instancia
+    # Instancia 
     def aniversario(self):
         self.idade += 1
 
