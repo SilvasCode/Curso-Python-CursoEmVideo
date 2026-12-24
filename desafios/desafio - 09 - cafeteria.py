@@ -1,7 +1,7 @@
 from abc import ABC, abstractmethod #misturar()é um metodo
 
 # Classe Mãe/Abstrata
-class BebidaQuente(ABC):
+class BebidaQuente(ABC): 
 
     def preparar(self): # metodo concreto
         print("==== Inicializando o Preparo ====")
